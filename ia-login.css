@@ -1,0 +1,173 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0px;
+    background-color: rgb(232, 229, 248);
+}
+
+.email {
+    background-color: rgb(39, 33, 92);
+    width: 600px;
+    height: 600px;
+    margin: 9% auto;
+    position: absolute;
+    left: 19%;
+    border-radius: 20px;
+}
+
+.h1 {
+    color: rgb(209, 221, 255);
+    position: absolute;
+    top: 80px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+}
+
+.email-input {
+    position: absolute;
+    top: 230px;
+    left: 5.5%;
+}
+.email-input input{
+    color: rgb(255, 255, 255);
+    padding: 30px;
+    width: 530px;
+    font-size: 20px;
+    border-radius: 30px;
+    border: 2px solid rgb(235, 236, 255);
+    transition: border 0.5s ease;
+    padding-left: 70px;
+    background-color: transparent;
+    caret-color: #ffffff;
+}
+
+.email-input input::placeholder {
+    color: rgb(255, 255, 255);
+}
+
+.email-input input:focus {
+    outline: none;
+    border: 2px solid rgb(43, 82, 255);
+}
+
+.email-input :hover{
+    border: 2px solid rgb(114, 164, 255);
+}
+
+
+.password-input {
+    position: absolute;
+    top: 350px;
+    left: 5.5%;
+}
+.password-input input{
+    color: rgb(255, 255, 255);
+    padding: 30px;
+    width: 530px;
+    font-size: 20px;
+    border-radius: 30px;
+    border: 2px solid rgb(235, 236, 255);
+    transition: border 0.5s ease;
+    padding-left: 70px;
+    background-color: transparent;
+    caret-color: #ffffff;
+}
+
+.password-input input:focus {
+    outline: none;
+    border: 2px solid rgb(43, 82, 255);
+}
+
+.password-input :hover{
+    border: 2px solid rgb(114, 164, 255);
+}
+
+.password-input input::placeholder {
+    color: rgb(255, 255, 255);
+}
+
+
+
+
+.box {
+    position: absolute;
+    left: 50.8%;
+    top: 170px;
+}
+.box img {
+    width: 600px;
+    height: 600px;
+    border-radius: 20px;
+}
+
+
+
+
+
+
+.box-h1 {
+    display: none;
+    position: absolute;
+    left: 19%;
+    background-color: white;
+    padding: 30px;
+    width: 300px;
+    border-radius: 20px;
+    top: 85%;
+}
+
+.box-h1 h1 {
+    position: relative;
+    color: rgb(0, 37, 80);
+}
+
+
+.user {
+    position: absolute;
+    top: 44.5%;
+    left: 22%;
+}
+.user img {
+    position: relative;
+    width: 40px;
+    height: 40px;
+}
+
+.lock {
+    position: absolute;
+    top: 57.5%;
+    left: 22%;
+}
+.lock img {
+    position: relative;
+    width: 40px;
+    height: 40px;
+}
+
+
+
+.button-input {
+    position: relative;
+    top: 480px;
+    left: 7%;
+}
+.button-input button {
+    padding: 23px;
+    font-size: 25px;
+    width: 520px;
+    border-radius: 50px;
+    border: none;
+    outline: none;
+    transition: all 0.7s ease;
+}
+.button-input button:hover {
+    background-color: rgb(114, 164, 255);
+    color: white;
+    cursor: pointer;
+}
